@@ -1,4 +1,4 @@
-module github.com/luxfi/sampler
+module lux.network/sampler
 
 go 1.27.1
 
